@@ -1,0 +1,12 @@
+apple 95
+banana 105
+egg 78
+rice 200
+roti 120
+dal 150
+milk 120
+chicken_breast 165
+oats 150
+bread 80
+paneer 265
+curd 98
